@@ -20,5 +20,12 @@ export default function SprintReportGuide() {
     <h2>Write blockers and next steps yourself</h2>
     <p>A blocker should explain what stalled and what would unblock it. For example, “We need the campus calendar’s timezone rules before validating imports.” A next step should be concrete enough to pick up. For example, “Collect timezone examples and add import fixtures.”</p>
     <p>Use this <Link href="/examples/sprint-report">before-and-after sprint report</Link> as a model, or read how <Link href="/guides/github-contribution-report">GitHub commit attribution</Link> affects the evidence.</p>
+    <h2>Sprint report outline</h2>
+    <ul>
+      <li><strong>Sprint dates and goal.</strong> State the reporting period and what the team planned to deliver.</li>
+      <li><strong>Completed work and evidence.</strong> Summarize each outcome, describe your role, and link to the relevant commits or pull requests.</li>
+      <li><strong>Blockers and next steps.</strong> Record what needs a decision or follow-up and who will own it.</li>
+    </ul>
+    <p><Link href="/#report-generator">Generate a draft from GitHub commits</Link>, then fill in the sprint goal, blockers, and next steps from your team notes.</p>
   </ResourcePage>;
 }

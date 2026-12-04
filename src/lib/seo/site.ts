@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const siteName = "CommitCred";
-export const siteTitle = "CommitCred — Your Commits. Your Credit.";
-export const siteDescription = "Turn your public GitHub contributions into editable sprint reports with source-linked evidence. Free, with no sign-up.";
+export const siteTitle = "GitHub Sprint Report Generator | CommitCred";
+export const siteDescription = "Generate a free sprint report from a public GitHub repository. Filter commits by contributor and date, review the source links, and export an editable report.";
 export const socialImage = "/opengraph-image";
 export const indexablePaths = [
   "/",
