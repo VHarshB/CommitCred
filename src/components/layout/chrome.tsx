@@ -15,7 +15,11 @@ export function Header() {
 
 export function Footer() {
   return <footer className="site-footer"><div className="site-width footer-inner">
-    <div><strong>CommitCred</strong><p>Your commits. Your credit.</p></div>
+    <div>
+      <strong>CommitCred</strong>
+      <p>Your commits. Your credit.</p>
+      <p>Made by <a href="https://www.harshvaishya.tech/">Harsh</a></p>
+    </div>
     <nav aria-label="Footer"><a href={project}>GitHub</a><Link href="/privacy">Privacy</Link><Link href="/#how-it-works">How it works</Link></nav>
   </div></footer>;
 }
