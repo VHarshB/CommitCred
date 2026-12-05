@@ -9,5 +9,22 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" data-scroll-behavior="smooth"><body><a className="skip-link" href="#main">Skip to content</a><Header/>{children}<Footer/></body></html>;
+  return (
+    <html lang="en" data-scroll-behavior="smooth">
+      <head>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MLTK8M86" />
+        <script>{`
+          window.dataLayer = window.dataLayer || [];
+          function gtag() { dataLayer.push(arguments); }
+          gtag('js', new Date());
+        `}</script>
+      </head>
+      <body>
+        <a className="skip-link" href="#main">Skip to content</a>
+        <Header />
+        {children}
+        <Footer />
+      </body>
+    </html>
+  );
 }
