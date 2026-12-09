@@ -1,6 +1,8 @@
 # CommitCred
 
-CommitCred turns public GitHub commits into editable, source-linked sprint reports. Basic Report is free and requires no sign-in or credentials. Open the worked example to try the editor without GitHub.
+CommitCred turns public GitHub commits into editable, source-linked sprint reports. Basic Report is free and requires no sign-in or credentials.
+
+[Try the CommitCred sprint report generator](https://commitcred.netlify.app/) or [open the worked example](https://commitcred.netlify.app/examples/sprint-report) to try the editor without GitHub.
 
 ## Run locally
 

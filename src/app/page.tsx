@@ -23,9 +23,9 @@ export default function Home() {
     <section className="site-width how" id="how-it-works">
       <h2>How to generate a sprint report from GitHub</h2>
       <div className="steps">
-        <div><Github/><h3>Connect a repository</h3><p>Paste a public GitHub URL and choose your username.</p></div>
+        <div><Github/><h3>Choose a repository</h3><p>Paste a public GitHub URL and choose a contributor. Basic Report is free and requires no account.</p></div>
         <div><GitCommitHorizontal/><h3>Gather the evidence</h3><p>Pick a date range to summarize commits on the default branch.</p></div>
-        <div><FilePenLine/><h3>Make it yours</h3><p>Review the source links, edit your recap, and export it.</p></div>
+        <div><FilePenLine/><h3>Edit and export your report</h3><p>Review the GitHub commit links, edit your recap, and download it as Markdown or plain text.</p></div>
       </div>
       <ul className="resource-links" aria-label="Examples and guides">
         <li><Link href="/examples/sprint-report">GitHub sprint report example</Link></li>
